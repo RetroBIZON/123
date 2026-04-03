@@ -1,0 +1,12 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="root" style="flex-grow: 1;">
+        <ui:VisualElement name="panel" style="flex-grow: 1; position: absolute; width: 600px; height: 350px; translate: -300px -175px; background-color: rgba(0, 0, 0, 0.78); border-top-left-radius: 10px; border-top-right-radius: 10px; border-bottom-right-radius: 10px; border-bottom-left-radius: 10px; top: 244px; left: 1004px;">
+            <ui:Label text=" УРОВЕНЬ 1 ПРОЙДЕН!" name="title" style="-unity-text-align: upper-center; align-items: center; margin-top: 30px; margin-right: auto; margin-bottom: 20px; margin-left: auto; text-overflow: clip; -unity-font-style: bold; font-size: 48px; color: rgb(255, 215, 0); white-space: normal;"/>
+            <ui:Label text="Выберите действие:" name="hintText" style="color: rgb(255, 255, 255); -unity-text-align: upper-center; align-items: center; margin-top: 10px; margin-bottom: 30px; margin-right: auto; margin-left: auto; font-size: 20px;"/>
+            <ui:VisualElement name="buttonsContainer" style="flex-grow: 1; flex-direction: row; justify-content: center; align-items: center; margin-top: 20px; margin-bottom: 30px;">
+                <ui:Button text="Заново" name="restartButton" style="width: 200px; height: 50px; color: rgb(255, 255, 255); background-color: rgb(200, 100, 0); margin-left: 10px; margin-right: 10px;"/>
+                <ui:Button text="СЛЕДУЮЩИЙ УРОВЕНЬ" name="nextLevelButton" style="width: 200px; height: 50px; -unity-font-style: bold; color: rgb(255, 255, 255); background-color: rgb(0, 100, 200); margin-left: 10px; margin-right: 10px;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
